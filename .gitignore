@@ -1,0 +1,5 @@
+config.js
+.DS_Store
+icons/icon.png
+node_modules
+dist

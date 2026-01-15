@@ -1,0 +1,124 @@
+#ai-helper-modal {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 999999;
+  font-family: Arial, sans-serif;
+}
+
+#ai-helper-card {
+  width: 360px;
+  background: #111827;
+  color: #f9fafb;
+  border-radius: 10px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+#ai-helper-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: #020617;
+  font-weight: bold;
+}
+
+#ai-helper-header button {
+  background: none;
+  border: none;
+  color: #cbd5f5;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#ai-helper-body {
+  padding: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.ai-answer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+.ai-answer-title {
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+.ai-copy-btn {
+  background: none;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.ai-copy-btn:hover {
+  color: #38bdf8;
+}
+
+.ai-copy-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.ai-copy-icon.success {
+  color: #10b981;
+}
+
+.ai-answer-value {
+  font-size: 15px;
+  font-weight: 500;
+  background: #020617;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.ai-answer-explanation {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e5e7eb;
+}
+#ai-helper-footer {
+  padding: 8px 12px;
+  background: #020617;
+  font-size: 11px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border-top: 1px solid #1f2937;
+  color: #9ca3af;
+}
+
+.ai-footer-link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.ai-footer-link:hover {
+  text-decoration: underline;
+}
+
+.ai-footer-icon {
+  width: 20px;
+  height: 20px;
+  color: #38bdf8;
+}
